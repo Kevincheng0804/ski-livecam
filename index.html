@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白樺高原 雪場即時影像</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<style>
+:root{--bg:#FFFCF6;--ink:#3E3A39;--coral:#F2A497;--yel:#F6D27A;--sky:#A8D3E6;--leaf:#B9DAA5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Huninn","PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 40px}
+h1{font-weight:400;font-size:clamp(28px,7vw,40px);line-height:1.15;margin:6px 0 4px}
+.tag{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:1px 10px;font-size:13px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px;margin-top:18px}
+.cam{background:#fff;border:3px solid var(--ink);border-radius:24px;box-shadow:0 5px 0 var(--ink);overflow:hidden}
+.cam header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-bottom:3px solid var(--ink)}
+.cam:nth-child(1) header{background:var(--sky)}.cam:nth-child(2) header{background:var(--leaf)}.cam:nth-child(3) header{background:var(--yel)}.cam:nth-child(4) header{background:var(--coral)}
+.live{font-size:12px;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:0 8px;white-space:nowrap}
+.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e2574c;margin-right:5px;animation:b 1.6s steps(2) infinite}
+@keyframes b{50%{opacity:.2}}
+.frame{position:relative;aspect-ratio:16/9;background:#F5EFE3}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cam footer{padding:8px 14px;font-size:14px}
+a{color:var(--ink);text-decoration-color:var(--coral);text-decoration-thickness:3px;text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:3px solid var(--ink);border-radius:14px;background:#fff;text-decoration:none;margin:14px 8px 0 0}
+.note{font-size:13px;opacity:.75}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">2027 滑雪行程</span>
+  <h1>白樺高原 雪場即時影像</h1>
+  <p style="margin:0">我們去的是しらかば2in1（前兩個）。畫面是空白的話，點下面的連結直接開。</p>
+
+  <div class="grid">
+    <section class="cam"><header><b style="font-weight:400">2in1 Pleasure 上段</b><span class="live">LIVE</span></header>
+      <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036042047959/embed" title="2in1 Pleasure 上段 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036042047959/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
+    <section class="cam"><header><b style="font-weight:400">2in1 Pleasure 下段</b><span class="live">LIVE</span></header>
+      <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040349274/embed" title="2in1 Pleasure 下段 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040349274/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
+    <section class="cam"><header><b style="font-weight:400">白樺高原國際 山腳</b><span class="live">LIVE</span></header>
+      <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/embed" title="白樺高原國際 山腳 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
+    <section class="cam"><header><b style="font-weight:400">白樺高原國際 山頂</b><span class="live">LIVE</span></header>
+      <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040348839/embed" title="白樺高原國際 山頂 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040348839/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
+  </div>
+
+  <a class="btn" href="https://whitebirch.co.jp/winter-season/live-camera/" target="_blank" rel="noopener">白樺高原官網影像頁</a>
+  <a class="btn" href="https://whitebirch.co.jp/winter-season/" target="_blank" rel="noopener">雪場官網</a>
+  <p class="note">影像由白樺高原官網提供（skiday.app）。</p>
+</div>
+</body>
+</html>
