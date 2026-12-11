@@ -19,6 +19,7 @@ h1{font-weight:400;font-size:clamp(28px,7vw,40px);line-height:1.15;margin:6px 0 
 .live{font-size:12px;background:#fff;border:2px solid var(--ink);border-radius:99px;padding:0 8px;white-space:nowrap}
 .live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e2574c;margin-right:5px;animation:b 1.6s steps(2) infinite}
 @keyframes b{50%{opacity:.2}}
+.featwrap{margin-top:18px}.feat header{background:var(--sky)!important}.grid .cam:nth-child(1) header{background:var(--leaf)}.grid .cam:nth-child(2) header{background:var(--yel)}.grid .cam:nth-child(3) header{background:var(--coral)}
 .frame{position:relative;aspect-ratio:16/9;background:#F5EFE3}
 .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .cam footer{padding:8px 14px;font-size:14px}
@@ -32,8 +33,14 @@ a{color:var(--ink);text-decoration-color:var(--coral);text-decoration-thickness:
 <div class="wrap">
   <span class="tag">2027 滑雪行程</span>
   <h1>白樺高原 雪場即時影像</h1>
-  <p style="margin:0">我們去的是しらかば2in1（前兩個）。畫面是空白的話，點下面的連結直接開。</p>
+  <p style="margin:0">最上面是白樺高原國際メインコース山麓的即時畫面。畫面空白的話，點下面的連結直接開。</p>
 
+  <div class="featwrap">
+    <section class="cam feat"><header><b style="font-weight:400">白樺高原國際 メインコース 山麓</b><span class="live">LIVE</span></header>
+      <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/embed" title="白樺高原國際 メインコース 山麓 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
+  </div>
+  <h2 style="font-weight:400;font-size:22px;margin:28px 0 0">其他鏡頭</h2>
   <div class="grid">
     <section class="cam"><header><b style="font-weight:400">2in1 Pleasure 上段</b><span class="live">LIVE</span></header>
       <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036042047959/embed" title="2in1 Pleasure 上段 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
@@ -41,9 +48,6 @@ a{color:var(--ink);text-decoration-color:var(--coral);text-decoration-thickness:
     <section class="cam"><header><b style="font-weight:400">2in1 Pleasure 下段</b><span class="live">LIVE</span></header>
       <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040349274/embed" title="2in1 Pleasure 下段 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
       <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040349274/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
-    <section class="cam"><header><b style="font-weight:400">白樺高原國際 山腳</b><span class="live">LIVE</span></header>
-      <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/embed" title="白樺高原國際 山腳 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
-      <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/865036045460456/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
     <section class="cam"><header><b style="font-weight:400">白樺高原國際 山頂</b><span class="live">LIVE</span></header>
       <div class="frame"><iframe src="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040348839/embed" title="白樺高原國際 山頂 即時影像" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
       <footer><a href="https://skiday.app/7dGYnaLArVRaXUDgvrK7/869223040348839/embed" target="_blank" rel="noopener">另開視窗看</a></footer></section>
